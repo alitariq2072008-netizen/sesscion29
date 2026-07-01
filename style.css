@@ -1,0 +1,46 @@
+div{
+     display: flex;
+    align-items: center;
+    gap: 10px;
+   
+    
+}
+
+body{
+      margin: 0;
+    padding: 0;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f2f2f2;
+}
+
+
+
+
+.b1,.b2{
+    border: none  ;
+    color: white;
+    font-size: 20px;
+    border-radius: 5px;
+
+    padding:10px  20px ;
+    gap: 20px;
+   background-color: #333;
+   cursor: pointer;
+
+}
+
+.b1.b2:hover{
+   background: #f2f2f2;
+}
+
+.slide{
+    width: 600px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    
+}
